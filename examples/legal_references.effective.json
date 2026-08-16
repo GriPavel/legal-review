@@ -1,0 +1,110 @@
+{
+  "schema": "registry/1",
+  "generated_at": "2026-08-07T12:00:00Z",
+  "references": [
+    {
+      "id": "ref-001",
+      "canonical_key": "jurisdiction:RU|source_law:GK|article:424",
+      "type": "code_article",
+      "title": "Правило об определении цены соглашением сторон",
+      "checked_claim": "Проверено, вправе ли одна сторона договора самостоятельно изменить согласованную цену после начала исполнения без заранее определённого механизма.",
+      "edition": {
+        "date": "2026-08-07",
+        "status": "active"
+      },
+      "edition_relevant_date": "2026-08-07",
+      "aka_keys": [],
+      "verification_status": "verified",
+      "sources": [
+        {
+          "url": "https://pravo.gov.ru/proxy/ips/?docbody=&nd=102014186",
+          "quote": "Исполнение договора оплачивается по цене, установленной соглашением сторон.",
+          "source_type": "official",
+          "accessed_at": "2026-08-07",
+          "edition_note": "Действующая редакция на дату отчёта"
+        },
+        {
+          "url": "https://www.consultant.ru/document/cons_doc_LAW_5142/",
+          "quote": "Изменение цены после заключения договора допускается в случаях и на условиях, предусмотренных договором или законом.",
+          "source_type": "legal_database",
+          "accessed_at": "2026-08-07",
+          "edition_note": "Сверено с действующей редакцией"
+        }
+      ],
+      "discrepancies": [],
+      "verified_in_phase": [
+        "5",
+        "9.5"
+      ],
+      "availability_notes": []
+    },
+    {
+      "id": "ref-002",
+      "canonical_key": "jurisdiction:RU|court:VS|topic:representative-authority",
+      "type": "court_decision",
+      "title": "Судебная позиция о проверке полномочий представителя",
+      "checked_claim": "Проверено, какие обстоятельства суд учитывает при оценке полномочий лица, подписавшего договор от имени организации, и последующего одобрения сделки.",
+      "edition": {
+        "date": "2026-08-07",
+        "status": "active"
+      },
+      "edition_relevant_date": "2026-08-07",
+      "aka_keys": [],
+      "verification_status": "partial",
+      "sources": [
+        {
+          "url": "https://vsrf.ru/documents/practice/",
+          "quote": "При оценке сделки учитываются представленные полномочия и последующее поведение представляемого лица.",
+          "source_type": "official",
+          "accessed_at": "2026-08-07",
+          "edition_note": "Обзор судебной практики"
+        }
+      ],
+      "discrepancies": [
+        "Требуется проверить применимость позиции к конкретной доверенности"
+      ],
+      "verified_in_phase": [
+        "5"
+      ],
+      "availability_notes": [
+        "Прямая загрузка источника вернула HTTP 403; текст получен через scripts/fetch_source.py со второй попытки"
+      ]
+    },
+    {
+      "id": "ref-003",
+      "canonical_key": "jurisdiction:RU|agency:fas|topic:contract-notices",
+      "type": "clarification",
+      "title": "Разъяснение о доказуемом направлении уведомлений",
+      "checked_claim": "Проверено, какие сведения о канале, адресате и моменте доставки рекомендуется фиксировать, чтобы подтвердить направление юридически значимого уведомления.",
+      "edition": {
+        "date": "2026-08-07",
+        "status": "active"
+      },
+      "edition_relevant_date": "2026-08-07",
+      "aka_keys": [],
+      "verification_status": "verified",
+      "sources": [
+        {
+          "url": "https://fas.gov.ru/documents/",
+          "quote": "Условия договора должны позволять определить адресата, способ направления и момент получения уведомления.",
+          "source_type": "official",
+          "accessed_at": "2026-08-07",
+          "edition_note": "Проверено 7 августа 2026 года"
+        },
+        {
+          "url": "https://www.consultant.ru/document/cons_doc_LAW_5142/",
+          "quote": "Юридически значимое сообщение влечёт последствия с момента доставки адресату или его представителю.",
+          "source_type": "legal_database",
+          "accessed_at": "2026-08-07",
+          "edition_note": "Сверено с действующей редакцией"
+        }
+      ],
+      "discrepancies": [],
+      "verified_in_phase": [
+        "5",
+        "9.5"
+      ],
+      "availability_notes": []
+    }
+  ]
+}

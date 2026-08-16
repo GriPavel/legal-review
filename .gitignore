@@ -1,0 +1,19 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Workspace (runtime, не коммитим)
+_legal_review_workspace/
+_bulk_cache_*/
+
+# IDE
+.idea/
+.vscode/
+__pycache__/
+*.pyc
+.pytest_cache/
+_legal_review_workspace/

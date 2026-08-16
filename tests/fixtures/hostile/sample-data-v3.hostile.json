@@ -1,0 +1,391 @@
+{
+  "schema_version": "2.1",
+  "skill_version": "3.0.0",
+  "generated_at": "2026-08-07T12:00:00Z",
+  "document": {
+    "title": "<script>alert(\"title\")</script> Договор \"Ромашка\" & Co",
+    "canonical_type": "service_contract",
+    "document_class": "contract",
+    "document_subclass": "услуги, стадия до подписания",
+    "region": null,
+    "municipality": null,
+    "type_label": "Договор оказания услуг",
+    "jurisdiction": "RU",
+    "procedure_context": "pre_signing",
+    "party_position": "customer",
+    "extraction": {
+      "source_files": [
+        "service-contract.pdf"
+      ],
+      "extraction_format": "pdf",
+      "pages": 9,
+      "ocr_quality": "ok",
+      "encrypted": false,
+      "missing_attachments": true,
+      "extraction_warnings": [
+        "Приложение с техническим заданием во входных файлах отсутствует: объём услуг восстановлен по тексту договора"
+      ]
+    }
+  },
+  "user_context": {
+    "side": "Заказчик",
+    "context": "Документ получен от исполнителя и ещё не подписан",
+    "concerns": "<script>alert(\"concerns\")</script>"
+  },
+  "validation": {
+    "is_legal_document": true,
+    "is_russian_law": true,
+    "ocr_quality": "ok",
+    "size_strategy": "full",
+    "warnings": [
+      "Документ содержит оттиски печатей и отметку об электронной подписи — подлинность не верифицируется",
+      "Часть условий вынесена в приложение, которое не приложено к документу"
+    ],
+    "refusal_reason": null
+  },
+  "executive_summary": "Договор можно рассматривать только после правок: ограничьте одностороннее изменение цены, уточните порядок приёмки и подтвердите полномочия подписанта.",
+  "verdict_one_liner": "До подписания устраните критическое условие о цене и подтвердите полномочия подписанта.",
+  "worst_case_summary": "Исполнитель повысит цену после начала работ, а молчание заказчика будет признано приёмкой результата без замечаний.",
+  "findings": [
+    {
+      "id": "F-001",
+      "category": "critical",
+      "title": "Одностороннее изменение цены исполнителем",
+      "clause_ref": "п. 4.3",
+      "actionable": true,
+      "action_type": "redline",
+      "current_text": "Исполнитель вправе изменить стоимость услуг в одностороннем порядке, уведомив Заказчика.",
+      "proposed_text": "Стоимость услуг изменяется только по письменному соглашению сторон, подписанному до начала соответствующего этапа работ.",
+      "rationale": "Условие не устанавливает предел изменения и лишает заказчика возможности заранее оценить расходы.",
+      "risk_summary": "Цена может вырасти после начала исполнения без согласия заказчика.",
+      "consequences": "Непредвиденные расходы и спор о размере оплаты уже выполненных работ.",
+      "reference_ids": [
+        "ref-001"
+      ],
+      "reference_not_applicable": false,
+      "confidence": "high",
+      "confidence_reason": "‮\"кавычки\" & амперсанд​ в объяснении уверенности",
+      "effort_kind": "negotiate",
+      "linked_findings": []
+    },
+    {
+      "id": "F-002",
+      "category": "substantial",
+      "title": "Не подтверждены полномочия подписанта со стороны исполнителя",
+      "clause_ref": "преамбула и подпись",
+      "actionable": true,
+      "action_type": "verify",
+      "rationale": "В документе не названо основание полномочий представителя, а подтверждающий документ не приложен.",
+      "risk_summary": "Договор может быть подписан лицом без достаточных полномочий.",
+      "consequences": "Спор о действительности подписания и о последующем одобрении сделки.",
+      "reference_ids": [
+        "ref-002"
+      ],
+      "reference_not_applicable": false,
+      "confidence": "medium",
+      "confidence_reason": "‮\"кавычки\" & амперсанд​ в объяснении уверенности",
+      "effort_kind": "self",
+      "linked_findings": []
+    },
+    {
+      "id": "F-003",
+      "category": "minor",
+      "title": "Не унифицированы срок и способ уведомлений",
+      "clause_ref": "пп. 7.2 и 9.1",
+      "actionable": true,
+      "action_type": "negotiate",
+      "current_text": "Сторона уведомляет другую сторону в разумный срок.",
+      "rationale": "Разные разделы используют неопределённую формулировку и не задают единый канал связи.",
+      "risk_summary": "Момент доставки уведомления будет доказываться в споре.",
+      "consequences": "Дополнительные доказательственные споры при отказе от договора.",
+      "reference_ids": [
+        "ref-003"
+      ],
+      "reference_not_applicable": false,
+      "confidence": "low",
+      "confidence_reason": "‮\"кавычки\" & амперсанд​ в объяснении уверенности",
+      "effort_kind": "negotiate",
+      "linked_findings": []
+    },
+    {
+      "id": "F-004",
+      "category": "substantial",
+      "title": "Объём услуг определяется неприложенным документом",
+      "clause_ref": "п. 1.2",
+      "actionable": false,
+      "action_type": "inform",
+      "rationale": "Предмет договора описан отсылкой к приложению, которого нет во входных файлах.",
+      "risk_summary": "Проверить соразмерность цены и объёма услуг по имеющимся данным невозможно.",
+      "consequences": "Часть выводов о предмете и приёмке остаётся предположениями.",
+      "reference_ids": [],
+      "reference_not_applicable": true,
+      "confidence": "low",
+      "confidence_reason": "‮\"кавычки\" & амперсанд​ в объяснении уверенности",
+      "effort_kind": "self",
+      "linked_findings": []
+    }
+  ],
+  "next_steps": [
+    {
+      "title": "<script>alert(\"step\")</script>‮шаг​первый",
+      "detail": "javascript:alert(1) и data:text/html,<script>alert(2)</script> — \"кавычки\" & амперсанд",
+      "owner": "self"
+    },
+    {
+      "title": "<img src=x onerror=\"alert(3)\">",
+      "detail": "⁦<a href=\"javascript:alert(4)\">клик</a> 'одинарные' кавычки",
+      "owner": "lawyer"
+    }
+  ],
+  "missing_documents": [
+    {
+      "title": "<svg onload=\"alert(5)\"></svg>",
+      "why_needed": "<iframe src=\"data:text/html,<script>alert(6)</script>\"></iframe>‮",
+      "blocking": true
+    },
+    {
+      "title": "Приложение с «кавычками» & <b>тегами</b>",
+      "why_needed": "vbscript:msgbox(7) и file:///etc/passwd в тексте",
+      "blocking": false
+    }
+  ],
+  "analysis_completeness": {
+    "query_coverage": {
+      "planned": 14,
+      "answered": 9,
+      "partial": 3,
+      "not_found": 2
+    }
+  },
+  "deadlines": [
+    {
+      "id": "deadline-001",
+      "kind": "termination_notice",
+      "title": "Направить уведомление об отказе от продления",
+      "basis_reference_ids": [
+        "ref-003"
+      ],
+      "computed_from": {
+        "event": "принятие решения об отказе от продления",
+        "date": "2026-08-07",
+        "source": "user: дата решения подтверждена пользователем"
+      },
+      "counting": {
+        "unit": "calendar_days",
+        "rules": [
+          "start_next_day",
+          "move_to_next_working_day"
+        ]
+      },
+      "duration": 10,
+      "effect_of_expiry": "Истечение срока работает против пользователя: договор может продлиться на новый период.",
+      "confidence": "medium"
+    },
+    {
+      "id": "deadline-002",
+      "kind": "acceptance_objection",
+      "title": "Заявить замечания по результату услуг",
+      "basis_reference_ids": [
+        "ref-001"
+      ],
+      "computed_from": {
+        "event": "передача результата услуг заказчику",
+        "date": null,
+        "source": "unknown: во входных документах нет даты передачи результата"
+      },
+      "counting": {
+        "unit": "working_days",
+        "rules": [
+          "start_next_day"
+        ]
+      },
+      "duration": 3,
+      "effect_of_expiry": "Молчание заказчика может быть истолковано как приёмка результата без замечаний.",
+      "confidence": "low"
+    }
+  ],
+  "legal_references": [
+    {
+      "id": "ref-001",
+      "canonical_key": "jurisdiction:RU|source_law:GK|article:424",
+      "type": "code_article",
+      "title": "Правило об определении цены соглашением сторон",
+      "checked_claim": "Проверено, вправе ли одна сторона договора самостоятельно изменить согласованную цену после начала исполнения без заранее определённого механизма.",
+      "edition": {
+        "date": "2026-08-07",
+        "status": "active"
+      },
+      "edition_relevant_date": "2026-08-07",
+      "aka_keys": [],
+      "verification_status": "verified",
+      "sources": [
+        {
+          "url": "https://pravo.gov.ru/proxy/ips/?docbody=&nd=102014186",
+          "quote": "Исполнение договора оплачивается по цене, установленной соглашением сторон.",
+          "source_type": "official",
+          "accessed_at": "2026-08-07",
+          "edition_note": "Действующая редакция на дату отчёта"
+        },
+        {
+          "url": "https://www.consultant.ru/document/cons_doc_LAW_5142/",
+          "quote": "Изменение цены после заключения договора допускается в случаях и на условиях, предусмотренных договором или законом.",
+          "source_type": "legal_database",
+          "accessed_at": "2026-08-07",
+          "edition_note": "Сверено с действующей редакцией"
+        }
+      ],
+      "discrepancies": [],
+      "verified_in_phase": [
+        "5",
+        "9.5"
+      ],
+      "availability_notes": []
+    },
+    {
+      "id": "ref-002",
+      "canonical_key": "jurisdiction:RU|court:VS|topic:representative-authority",
+      "type": "court_decision",
+      "title": "Судебная позиция о проверке полномочий представителя",
+      "checked_claim": "Проверено, какие обстоятельства суд учитывает при оценке полномочий лица, подписавшего договор от имени организации, и последующего одобрения сделки.",
+      "edition": {
+        "date": "2026-08-07",
+        "status": "active"
+      },
+      "edition_relevant_date": "2026-08-07",
+      "aka_keys": [],
+      "verification_status": "partial",
+      "sources": [
+        {
+          "url": "https://vsrf.ru/documents/practice/",
+          "quote": "При оценке сделки учитываются представленные полномочия и последующее поведение представляемого лица.",
+          "source_type": "official",
+          "accessed_at": "2026-08-07",
+          "edition_note": "Обзор судебной практики"
+        }
+      ],
+      "discrepancies": [
+        "Требуется проверить применимость позиции к конкретной доверенности"
+      ],
+      "verified_in_phase": [
+        "5"
+      ],
+      "availability_notes": [
+        "Прямая загрузка источника вернула HTTP 403; текст получен через scripts/fetch_source.py со второй попытки"
+      ]
+    },
+    {
+      "id": "ref-003",
+      "canonical_key": "jurisdiction:RU|agency:fas|topic:contract-notices",
+      "type": "clarification",
+      "title": "Разъяснение о доказуемом направлении уведомлений",
+      "checked_claim": "Проверено, какие сведения о канале, адресате и моменте доставки рекомендуется фиксировать, чтобы подтвердить направление юридически значимого уведомления.",
+      "edition": {
+        "date": "2026-08-07",
+        "status": "active"
+      },
+      "edition_relevant_date": "2026-08-07",
+      "aka_keys": [],
+      "verification_status": "verified",
+      "sources": [
+        {
+          "url": "https://fas.gov.ru/documents/",
+          "quote": "Условия договора должны позволять определить адресата, способ направления и момент получения уведомления.",
+          "source_type": "official",
+          "accessed_at": "2026-08-07",
+          "edition_note": "Проверено 7 августа 2026 года"
+        },
+        {
+          "url": "https://www.consultant.ru/document/cons_doc_LAW_5142/",
+          "quote": "Юридически значимое сообщение влечёт последствия с момента доставки адресату или его представителю.",
+          "source_type": "legal_database",
+          "accessed_at": "2026-08-07",
+          "edition_note": "Сверено с действующей редакцией"
+        }
+      ],
+      "discrepancies": [],
+      "verified_in_phase": [
+        "5",
+        "9.5"
+      ],
+      "availability_notes": []
+    }
+  ],
+  "unverified_topics": [
+    {
+      "id": "unverified-001",
+      "norm_title": "<script>alert(\"topic\")</script>",
+      "what_was_checked": "Проверялось, существует ли применимый региональный акт и действует ли он на дату подготовки отчёта.",
+      "what_is_unconfirmed": "Не удалось подтвердить действующую редакцию и применимость найденного проекта акта к этому договору.",
+      "attempts": [
+        {
+          "source": "Официальный портал правовой информации региона",
+          "method": "Поиск по предмету регулирования и реквизитам проекта документа",
+          "result": "<a href=\"javascript:alert(8)\">результат</a>"
+        },
+        {
+          "source": "Федеральный портал правовой информации",
+          "method": "Поиск по названию органа и ключевым словам нормы",
+          "result": "Подтверждающий документ не найден"
+        }
+      ]
+    }
+  ],
+  "structure": {
+    "elements": [
+      {
+        "name": "Предмет",
+        "section": "п. 1",
+        "content": "Перечень услуг определяется техническим заданием, которое к документу не приложено"
+      },
+      {
+        "name": "Цена",
+        "section": "п. 4",
+        "content": "Базовая стоимость указана, но допускается одностороннее изменение"
+      },
+      {
+        "name": "Приёмка",
+        "section": "п. 6",
+        "content": "Молчание заказчика в течение трёх дней считается приёмкой"
+      }
+    ]
+  },
+  "formal_errors": [
+    {
+      "type": "structural_error",
+      "title": "Не заполнен номер технического задания",
+      "description": "В тексте есть ссылка на приложение без номера и даты, что затрудняет идентификацию объёма услуг.",
+      "severity": "substantial",
+      "reference_ids": []
+    }
+  ],
+  "scenarios": {
+    "optimistic": {
+      "description": "Стороны согласуют цену и порядок приёмки до подписания, после чего договор исполняется без спора.",
+      "probability": "35%"
+    },
+    "realistic": {
+      "description": "Исполнитель принимает часть правок, а спорные вопросы фиксируются в протоколе разногласий.",
+      "probability": "50%"
+    },
+    "pessimistic": {
+      "description": "Цена повышается в ходе работ, а результат считается принятым по истечении короткого срока для замечаний.",
+      "probability": "15%"
+    }
+  },
+  "scoring": {
+    "grade": "C",
+    "description": "Существенные риски, требуются правки",
+    "rationale": "Критическое условие о цене сочетается с короткой приёмкой и неполным комплектом документов.",
+    "key_reference_ids": [
+      "ref-001",
+      "ref-003"
+    ]
+  },
+  "manual_review_required": false,
+  "manual_review_reasons": [],
+  "capabilities": {
+    "cross_model_verification": "disabled",
+    "ground_truth_source": "verified_registry",
+    "external_sources": "available"
+  }
+}
